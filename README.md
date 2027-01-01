@@ -4,7 +4,7 @@ Exploring ideas, questioning assumptions, and turning concepts into practical pr
 
 ## About
 
-I am interested in the intersection of business, technology, research, and innovation. I enjoy exploring different fields, understanding problems, and developing ideas into practical applications.
+interested in the intersection of business, technology, research, and innovation. I enjoy exploring different fields, understanding problems, and developing ideas into practical applications.
 
 ## Projects
 
