@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile!
 
-I’m interested in exploring ideas across business, technology, research, and practical projects.
+interested in exploring ideas across business, technology, research, and practical projects.
 
 ## Connect with me
 
